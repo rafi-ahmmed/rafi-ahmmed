@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="https://res.cloudinary.com/dghtlkpri/image/upload/v1796767151/Rafi_Ahmmed_Siyam_Developer_Banner_lnftlq.png"
+    src="https://res.cloudinary.com/dghtlkpri/image/upload/v1796767922/rafi_ahmmed_siyam_github_readme_banner_1700x532_gmtoag.png"
     alt="Rafi Ahmmed Siyam Banner"
     width="100%"
   />
