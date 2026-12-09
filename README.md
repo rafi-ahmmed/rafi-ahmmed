@@ -7,11 +7,9 @@
 </p>
 
 
-<svg width="820" height="90" viewBox="0 0 820 90" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <text x="50%" y="56" text-anchor="middle" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Noto Sans, Helvetica, Arial, sans-serif, &#39;Apple Color Emoji&#39;, &#39;Segoe UI Emoji&#39;" font-size="38" font-weight="600" letter-spacing="-0.4">
-    Hi 👋 , I'm Rafi Ahmmed
-  </text>
-</svg>
+<p align="center">
+  <img width="760" src="data:image/svg+xml;utf8,%3Csvg%20width%3D%221000%22%20height%3D%22120%22%20viewBox%3D%220%200%201000%20120%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2278%22%20text-anchor%3D%22middle%22%20fill%3D%22%23E6EDF3%22%20font-family%3D%22-apple-system%2C%20BlinkMacSystemFont%2C%20%27Segoe%20UI%27%2C%20Noto%20Sans%2C%20Helvetica%2C%20Arial%2C%20sans-serif%2C%20%27Apple%20Color%20Emoji%27%2C%20%27Segoe%20UI%20Emoji%27%22%20font-size%3D%2256%22%20font-weight%3D%22700%22%20letter-spacing%3D%22-0.5%22%3EHi%20%F0%9F%91%8B%20%2C%20I%27m%20Rafi%20Ahmmed%3C%2Ftext%3E%3C%2Fsvg%3E" alt="Hi 👋 , I'm Rafi Ahmmed" />
+</p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
