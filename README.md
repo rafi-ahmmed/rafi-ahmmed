@@ -19,9 +19,9 @@
   <a href="https://rafi-ahmmed.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/PORTFOLIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://drive.google.com/file/d/1_hTe5HIrspqef1KMZ3ftvzzfFuOViLPc/view" target="_blank">
+  <!-- <a href="https://drive.google.com/file/d/1_hTe5HIrspqef1KMZ3ftvzzfFuOViLPc/view" target="_blank">
     <img src="https://img.shields.io/badge/RESUME-1D4ED8?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" />
-  </a>
+  </a> -->
   <a href="https://www.linkedin.com/in/rafi-ahmmed1/" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
