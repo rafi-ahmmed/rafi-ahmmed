@@ -88,9 +88,9 @@ As a Computer Science and Technology student, I specialize in building scalable,
 
 <h3>🚀 Featured Projects</h3>
 
-<table>
+<table align="left" width="49%">
   <tr>
-    <td width="50%" valign="top">
+    <td>
       <h4>🩸 LifeDrop — Blood Donation & Emergency Platform</h4>
       <p>Full-stack emergency blood donor matching and donation management system with Redis caching, Passport.js auth, EJS email alerts, and bKash payment integration.</p>
       <p><b>Tech:</b> TypeScript, Express.js, PostgreSQL, Prisma, Redis, bKash</p>
@@ -103,7 +103,12 @@ As a Computer Science and Technology student, I specialize in building scalable,
         </a>
       </p>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+</table>
+
+<table align="right" width="49%">
+  <tr>
+    <td>
       <h4>🏠 RentNest — Rental Property Marketplace</h4>
       <p>Role-based rental property platform for Tenants, Landlords, and Admins featuring advanced property filtering, booking requests, and Stripe webhook verification.</p>
       <p><b>Tech:</b> Next.js, TypeScript, Tailwind CSS, Express.js, PostgreSQL, Prisma, Stripe</p>
@@ -117,8 +122,13 @@ As a Computer Science and Technology student, I specialize in building scalable,
       </p>
     </td>
   </tr>
+</table>
+
+<br clear="both"/>
+
+<table align="left" width="49%">
   <tr>
-    <td width="50%" valign="top">
+    <td>
       <h4>📦 ParcelPro — Parcel Delivery & Logistics System</h4>
       <p>End-to-end parcel booking and delivery tracking web application with automated pricing calculation, role-based dashboards, Firebase Auth, and Stripe checkout.</p>
       <p><b>Tech:</b> React, TanStack Query, Tailwind CSS, Node.js, Express.js, MongoDB, Stripe</p>
@@ -131,7 +141,12 @@ As a Computer Science and Technology student, I specialize in building scalable,
         </a>
       </p>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+</table>
+
+<table align="right" width="49%">
+  <tr>
+    <td>
       <h4>🎬 Doomsday Ready — MCU Rewatch & Seat Optimizer</h4>
       <p>Full-stack rewatch dependency planner and cinema seat-bundle booking engine built with circular dependency graph validation and PostgreSQL persistence.</p>
       <p><b>Tech:</b> React, TypeScript, PostgreSQL, Node.js, Express.js</p>
@@ -146,6 +161,8 @@ As a Computer Science and Technology student, I specialize in building scalable,
     </td>
   </tr>
 </table>
+
+<br clear="both"/>
 
 
 
