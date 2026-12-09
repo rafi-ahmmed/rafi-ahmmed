@@ -19,7 +19,7 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&background_color=0D1117&snake_color=F59E0B&dots_color=1E293B,083344,0E7490,F59E0B,FBBF24
 
       - name: push to dist branch
         uses: peaceiris/actions-gh-pages@v4
