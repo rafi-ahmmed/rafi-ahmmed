@@ -7,7 +7,11 @@
 </p>
 
 
- # Hi 👋, I'm Rafi Ahmmed
+<svg width="820" height="90" viewBox="0 0 820 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <text x="50%" y="56" text-anchor="middle" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Noto Sans, Helvetica, Arial, sans-serif, &#39;Apple Color Emoji&#39;, &#39;Segoe UI Emoji&#39;" font-size="38" font-weight="600" letter-spacing="-0.4">
+    Hi 👋 , I'm Rafi Ahmmed
+  </text>
+</svg>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
