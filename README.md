@@ -32,7 +32,7 @@
 
 ---
 
-## 👨‍💻 About Me
+<h3>👨‍💻 About Me</h3>
 
 As a Computer Science and Technology student, I specialize in building scalable, reliable, and business-focused web applications. I bridge the gap between clean code and practical product value, whether that is architecting full-stack platforms with role-based workflows and payment integrations or designing strongly-typed RESTful APIs and relational schemas.
 
