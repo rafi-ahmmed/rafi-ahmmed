@@ -41,7 +41,7 @@ As a Computer Science and Technology student, I specialize in building scalable,
 * ⚡ **Highlights:** Built real-world projects like **LifeDrop**, **RentNest**, and **ParcelPro** with authentication, payment flows, and clean UI architecture.
 * 📫 **Reach out:** [rafi.ahmmed920@gmail.com](mailto:rafi.ahmmed920@gmail.com)
 
-<br>
+---
 
 <h3>🛠️ Tech Stack & Skills</h3>
 
