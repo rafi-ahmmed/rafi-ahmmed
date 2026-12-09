@@ -19,14 +19,14 @@
   <a href="https://rafi-ahmmed.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="YOUR_RESUME_GOOGLE_DRIVE_LINK" target="_blank">
+  <a href="https://docs.google.com/document/d/1Bi1oS-w6ldJ3QUI4bqlQgc8EtZH-QJokheQwviFqozo/edit" target="_blank">
     <img src="https://img.shields.io/badge/RESUME-2563EB?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" />
   </a>
   <a href="YOUR_LINKEDIN_URL" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="YOUR_FACEBOOK_URL" target="_blank">
-    <img src="https://img.shields.io/badge/FACEBOOK-2563EB?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  <a href="mailto:rafi.ahmmed920@gmail.com">
+    <img src="https://img.shields.io/badge/GMAIL-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=rafi-ahmmed&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge" alt="Profile Views" />
 </p>
