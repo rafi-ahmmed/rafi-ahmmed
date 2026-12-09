@@ -126,9 +126,8 @@ As a Computer Science and Technology student, I specialize in building scalable,
 </p>
 <!-- GitHub Snake  -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rafi-ahmmed/rafi-ahmmed/output/github-user-contribution.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rafi-ahmmed/rafi-ahmmed/output/github-user-contribution.svg" />
-    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/rafi-ahmmed/rafi-ahmmed/output/github-user-contribution.svg" width="100%" />
-  </picture>
+  <img
+  src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"
+  alt="Rafi ahmmed GitHub Contribution Snake"
+/>
 </p>
