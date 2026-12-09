@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Next.js+%7C+TypeScript+%7C+React;Express.js+%7C+PostgreSQL+%7C+Prisma"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0066FF&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Next.js+%7C+TypeScript+%7C+React;Express.js+%7C+PostgreSQL+%7C+Prisma"
       alt="Typing SVG"
     />
   </a>
@@ -17,18 +17,18 @@
 
 <p align="center">
   <a href="https://rafi-ahmmed.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge&logo=web&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://docs.google.com/document/d/1Bi1oS-w6ldJ3QUI4bqlQgc8EtZH-QJokheQwviFqozo/edit" target="_blank">
-    <img src="https://img.shields.io/badge/RESUME-2563EB?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" />
+    <img src="https://img.shields.io/badge/RESUME-1D4ED8?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" />
   </a>
   <a href="YOUR_LINKEDIN_URL" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:rafi.ahmmed920@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/GMAIL-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=rafi-ahmmed&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=rafi-ahmmed&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
