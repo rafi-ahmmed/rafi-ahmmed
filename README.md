@@ -5,25 +5,33 @@
     width="100%"
   />
 </p>
-<br>
-
-<h1 align="center">
-  Hi 👋, I'm Rafi Ahmmed Siyam
-</h1>
-
-<br>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;Express.js+%7C+PostgreSQL+%7C+Prisma;"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Next.js+%7C+TypeScript+%7C+React;Express.js+%7C+PostgreSQL+%7C+Prisma"
       alt="Typing SVG"
     />
   </a>
 </p>
 
-<br>
-<br>
+<p align="center">
+  <a href="https://rafi-ahmmed.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="YOUR_RESUME_GOOGLE_DRIVE_LINK" target="_blank">
+    <img src="https://img.shields.io/badge/RESUME-2563EB?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" />
+  </a>
+  <a href="YOUR_LINKEDIN_URL" target="_blank">
+    <img src="https://img.shields.io/badge/LINKEDIN-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="YOUR_FACEBOOK_URL" target="_blank">
+    <img src="https://img.shields.io/badge/FACEBOOK-2563EB?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=rafi-ahmmed&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge" alt="Profile Views" />
+</p>
+
+---
 
 * 👋 Hi, I'm **[@rafi-ahmmed](https://github.com/rafi-ahmmed)**
 * 💻 I'm a **Junior Full-Stack Developer** with a strong focus on **Backend Development**.
