@@ -5,7 +5,10 @@
     width="100%"
   />
 </p>
-<h2 align="center">Hi 👋, I'm Rafi Ahmmed</h2>
+
+<p align="center">
+  <b><big>Hi 👋, I'm Rafi Ahmmed</big></b>
+</p>
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img
