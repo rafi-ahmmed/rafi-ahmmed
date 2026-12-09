@@ -8,7 +8,7 @@
 
 
 <p align="center">
-  <img src="./header.svg" width="760" alt="Hi 👋 , I'm Rafi Ahmmed" />
+  <img src="./header.svg" width="500" alt="Hi 👋 , I'm Rafi Ahmmed" />
 </p>
 
 <p align="center">
