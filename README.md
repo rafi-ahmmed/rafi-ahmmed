@@ -17,7 +17,7 @@
 
 <p align="center">
   <a href="https://rafi-ahmmed.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/PORTFOLIO-0000?style=for-the-badge&logo=portfolio&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-0000?style=for-the-badge&logo=Similarweb&logoColor=white" alt="Portfolio" />
   </a>
   <!-- <a href="https://drive.google.com/file/d/1_hTe5HIrspqef1KMZ3ftvzzfFuOViLPc/view" target="_blank">
     <img src="https://img.shields.io/badge/RESUME-1D4ED8?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" />
