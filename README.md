@@ -28,7 +28,6 @@
   <a href="mailto:rafi.ahmmed920@gmail.com">
     <img src="https://img.shields.io/badge/GMAIL-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=rafi-ahmmed&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
