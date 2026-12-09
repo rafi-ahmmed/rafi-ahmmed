@@ -112,9 +112,10 @@ As a Computer Science and Technology student, I specialize in building scalable,
 
 <p align="center">
   <a href="https://git.io/streak-stats" target="_blank">
-    <img src="https://streak-stats.demolab.com?user=rafi-ahmmed&theme=prussian&timezone=%2B06%3A00&background=0D1117&border=1E293B&ring=0066FF&fire=38BDF8&currStreakLabel=0066FF&currStreakNum=FFFFFF&sideLabels=E2E8F0&dates=94A3B8&stroke=1E293B&border_radius=12" alt="GitHub Streak" width="52%" />
+    <img src="https://streak-stats.demolab.com?user=rafi-ahmmed&theme=prussian&timezone=%2B06%3A00&background=0D1117&border=1E293B&ring=0066FF&fire=38BDF8&currStreakLabel=0066FF&currStreakNum=FFFFFF&sideLabels=E2E8F0&dates=94A3B8&stroke=1E293B&border_radius=12" alt="GitHub Streak" width="58%" />
   </a>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=rafi-ahmmed&layout=compact&langs_count=5&bg_color=0D1117&border_color=1E293B&title_color=0066FF&text_color=E2E8F0&icon_color=38BDF8&radius=12" alt="Most Used Languages" width="44%" />
+  &nbsp;
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=rafi-ahmmed&layout=compact&langs_count=5&bg_color=0D1117&border_color=1E293B&title_color=0066FF&text_color=E2E8F0&icon_color=38BDF8&radius=12" alt="Most Used Languages" width="38%" />
 </p>
 
 <br />
