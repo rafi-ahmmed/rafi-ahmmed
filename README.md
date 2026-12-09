@@ -129,5 +129,5 @@
 <!-- GitHub Activity Graph -->
 <!-- সবার নিচে বড় অ্যাক্টিভিটি গ্রাফ চার্টটি -->
 <div>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rafi-ahmmed&theme=react&area=true" width="100%" alt="activity-graph graph" />  
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rafi-ahmmed&bg_color=0B0F19&color=A855F7&line=3B82F6&point=A855F7&area_color=2563EB&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
 <div/>
