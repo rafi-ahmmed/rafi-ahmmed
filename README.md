@@ -32,29 +32,14 @@
 
 ---
 
-* 👋 Hi, I'm **[@rafi-ahmmed](https://github.com/rafi-ahmmed)**
-* 💻 I'm a **Junior Full-Stack Developer** with a strong focus on **Backend Development**.
-* ⚙️ Building scalable backend applications using **Node.js, Express.js, PostgreSQL, and Prisma**.
-* 🎨 Creating responsive user interfaces with **React.js, Next.js, Tailwind CSS, and Shadcn UI**.
-* 🚀 Currently exploring **System Design, Authentication, API Architecture, and Performance Optimization**.
-* 🐧 Developing across **Fedora Linux** and **Windows**.
-* 🌐 Explore my portfolio: **[rafi-ahmmed.vercel.app](https://rafi-ahmmed.vercel.app)**
-* 📝 Connect with me on **[LinkedIn](https://www.linkedin.com/in/rafi-ahmmed920/)**
-* 📬 Reach me at **[rafi.ahmmed920@gmail.com](mailto:rafi.ahmmed920@gmail.com)**
+## 👨‍💻 About Me
 
-<br>
+As a Computer Science and Technology student, I specialize in building scalable, reliable, and business-focused web applications. I bridge the gap between clean code and practical product value, whether that is architecting full-stack platforms with role-based workflows and payment integrations or designing strongly-typed RESTful APIs and relational schemas.
 
-## Connect with me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/rafi-ahmmed920/" target="_blank">
-    <code><img src="https://i.ibb.co.com/8Lt5Z4R3/linkedin.png" alt="LinkedIn" width="30" /></code>
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://x.com/RafiAhmmed920" target="_blank">
-    <code><img src="https://i.ibb.co.com/Kc6rsG2N/icons8-x-50.png" alt="X" width="30" /></code>
-  </a>
-</p>
+* 💼 **Open to:** Full-Stack Developer, Backend Developer, and Software Engineering internship or entry-level roles.
+* 🚀 **Currently Building:** Full-stack web applications using **Next.js, TypeScript, Express.js, PostgreSQL, and Prisma**, alongside **Linux**-based development workflows.
+* ⚡ **Highlights:** Built real-world projects like **LifeDrop**, **RentNest**, and **ParcelPro** with authentication, payment flows, and clean UI architecture.
+* 📫 **Reach out:** [rafi.ahmmed920@gmail.com](mailto:rafi.ahmmed920@gmail.com)
 
 <br>
 
