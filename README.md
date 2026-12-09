@@ -88,22 +88,25 @@ As a Computer Science and Technology student, I specialize in building scalable,
 
 <h3>🚀 Featured Projects</h3>
 
-* **[LifeDrop](YOUR_LIFEDROP_LIVE_URL)** ([GitHub](YOUR_LIFEDROP_REPO_URL))  
+* **LifeDrop**  
   *TypeScript, Express.js, PostgreSQL, Prisma ORM, Redis, bKash*  
-  Full-stack emergency blood donation and assistance platform featuring Redis caching, Passport.js authentication, EJS email templates, and bKash payment integration.
+  Full-stack emergency blood donation and assistance platform featuring Redis caching, Passport.js authentication, EJS email templates, and bKash payment integration.  
+  [Live demo](YOUR_LIFEDROP_LIVE_URL) (one-click demo login) · [API code](YOUR_LIFEDROP_API_REPO_URL) · [Client code](YOUR_LIFEDROP_CLIENT_REPO_URL)
 
-* **[RentNest](YOUR_RENTNEST_LIVE_URL)** ([GitHub](YOUR_RENTNEST_REPO_URL))  
+* **RentNest**  
   *Next.js, TypeScript, Tailwind CSS, Node.js, Express.js, PostgreSQL, Prisma, Stripe*  
-  Full-stack rental property marketplace supporting role-based workflows for tenants, landlords, and admins with property filtering, booking management, and Stripe payment webhooks.
+  Full-stack rental property marketplace supporting role-based workflows for tenants, landlords, and admins with property filtering, booking management, and Stripe payment webhooks.  
+  [Live demo](YOUR_RENTNEST_LIVE_URL) (one-click demo login) · [API code](YOUR_RENTNEST_API_REPO_URL) · [Client code](YOUR_RENTNEST_CLIENT_REPO_URL)
 
-* **[ParcelPro](YOUR_PARCELPRO_LIVE_URL)** ([GitHub](YOUR_PARCELPRO_REPO_URL))  
+* **ParcelPro**  
   *React.js, TanStack Query, Tailwind CSS, Shadcn UI, Node.js, Express.js, MongoDB, Firebase Auth, Stripe*  
-  End-to-end parcel delivery and logistics management platform with automated pricing, role-based dashboards, Firebase Authentication, and Stripe checkout.
+  End-to-end parcel delivery and logistics management platform with automated pricing, role-based dashboards, Firebase Authentication, and Stripe checkout.  
+  [Live demo](YOUR_PARCELPRO_LIVE_URL) (one-click demo login) · [API code](YOUR_PARCELPRO_API_REPO_URL) · [Client code](YOUR_PARCELPRO_CLIENT_REPO_URL)
 
-* **[Doomsday Ready](YOUR_DOOMSDAY_LIVE_URL)** ([GitHub](YOUR_DOOMSDAY_REPO_URL))  
+* **Doomsday Ready**  
   *React, TypeScript, PostgreSQL, Node.js, Express.js*  
-  Full-stack MCU rewatch planner and cinema seat-bundle booking application built with circular dependency graph validation and PostgreSQL persistence.
-
+  Full-stack MCU rewatch planner and cinema seat-bundle booking application built with circular dependency graph validation and PostgreSQL persistence.  
+  [Live demo](YOUR_DOOMSDAY_LIVE_URL) · [API code](YOUR_DOOMSDAY_API_REPO_URL) · [Client code](YOUR_DOOMSDAY_CLIENT_REPO_URL)
 <br clear="both"/>
 
 
