@@ -117,12 +117,18 @@ As a Computer Science and Technology student, I specialize in building scalable,
   &nbsp;
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=rafi-ahmmed&layout=compact&langs_count=5&bg_color=0D1117&border_color=1E293B&title_color=0066FF&text_color=E2E8F0&icon_color=38BDF8&border_radius=12" alt="Most Used Languages" width="38%" />
 </p>
-
 <br />
-
 <!-- GitHub Activity Graph -->
 <p align="center">
   <a href="https://github.com/ashutosh00710/github-readme-activity-graph" target="_blank">
     <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rafi-ahmmed&bg_color=0d1117&color=94a3b8&line=0066ff&point=38bdf8&area_color=0066ff&area=true&radius=16" alt="Rafi Ahmmed's Contribution Graph" width="97%" />
   </a>
+</p>
+<!-- GitHub Snake  -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rafi-ahmmed/rafi-ahmmed/output/github-user-contribution.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rafi-ahmmed/rafi-ahmmed/output/github-user-contribution.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/rafi-ahmmed/rafi-ahmmed/output/github-user-contribution.svg" width="100%" />
+  </picture>
 </p>
