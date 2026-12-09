@@ -86,6 +86,70 @@ As a Computer Science and Technology student, I specialize in building scalable,
 
 ---
 
+<h3>🚀 Featured Projects</h3>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🩸 LifeDrop — Blood Donation & Emergency Platform</h4>
+      <p>Full-stack emergency blood donor matching and donation management system with Redis caching, Passport.js auth, EJS email alerts, and bKash payment integration.</p>
+      <p><b>Tech:</b> TypeScript, Express.js, PostgreSQL, Prisma, Redis, bKash</p>
+      <p>
+        <a href="YOUR_LIFEDROP_REPO_URL" target="_blank">
+          <img src="https://img.shields.io/badge/Source_Code-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
+        </a>
+        <a href="YOUR_LIFEDROP_LIVE_URL" target="_blank">
+          <img src="https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🏠 RentNest — Rental Property Marketplace</h4>
+      <p>Role-based rental property platform for Tenants, Landlords, and Admins featuring advanced property filtering, booking requests, and Stripe webhook verification.</p>
+      <p><b>Tech:</b> Next.js, TypeScript, Tailwind CSS, Express.js, PostgreSQL, Prisma, Stripe</p>
+      <p>
+        <a href="YOUR_RENTNEST_REPO_URL" target="_blank">
+          <img src="https://img.shields.io/badge/Source_Code-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
+        </a>
+        <a href="YOUR_RENTNEST_LIVE_URL" target="_blank">
+          <img src="https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📦 ParcelPro — Parcel Delivery & Logistics System</h4>
+      <p>End-to-end parcel booking and delivery tracking web application with automated pricing calculation, role-based dashboards, Firebase Auth, and Stripe checkout.</p>
+      <p><b>Tech:</b> React, TanStack Query, Tailwind CSS, Node.js, Express.js, MongoDB, Stripe</p>
+      <p>
+        <a href="YOUR_PARCELPRO_REPO_URL" target="_blank">
+          <img src="https://img.shields.io/badge/Source_Code-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
+        </a>
+        <a href="YOUR_PARCELPRO_LIVE_URL" target="_blank">
+          <img src="https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎬 Doomsday Ready — MCU Rewatch & Seat Optimizer</h4>
+      <p>Full-stack rewatch dependency planner and cinema seat-bundle booking engine built with circular dependency graph validation and PostgreSQL persistence.</p>
+      <p><b>Tech:</b> React, TypeScript, PostgreSQL, Node.js, Express.js</p>
+      <p>
+        <a href="YOUR_DOOMSDAY_REPO_URL" target="_blank">
+          <img src="https://img.shields.io/badge/Source_Code-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
+        </a>
+        <a href="YOUR_DOOMSDAY_LIVE_URL" target="_blank">
+          <img src="https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+
+
+
 <!-- শিরোনাম এবং হরিজন্টাল রুলার -->
 <h2 align="left">📊 GitHub Analytics & Statistics</h2>
 
