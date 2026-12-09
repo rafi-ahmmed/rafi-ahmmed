@@ -139,6 +139,8 @@ As a Computer Science and Technology student, I specialize in building scalable,
 
 <!-- GitHub Activity Graph -->
 <!-- সবার নিচে বড় অ্যাক্টিভিটি গ্রাফ চার্টটি -->
-<div>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rafi-ahmmed&bg_color=0B0F19&color=A855F7&line=3B82F6&point=A855F7&area_color=2563EB&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
-<div/>
+<p align="center">
+  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rafi-ahmmed&bg_color=0d1117&color=94a3b8&line=0066ff&point=38bdf8&area_color=0066ff&area=true&hide_title=true" alt="rafi-ahmmed's GitHub activity graph" width="100%" />
+  </a>
+</p>
