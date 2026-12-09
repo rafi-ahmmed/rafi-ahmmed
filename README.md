@@ -125,9 +125,9 @@ As a Computer Science and Technology student, I specialize in building scalable,
   </a>
 </p>
 <!-- GitHub Snake  -->
-<p align="center">
+<div align="center">
   <img
   src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"
   alt="Rafi ahmmed GitHub Contribution Snake"
 />
-</p>
+</div>
