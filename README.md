@@ -45,7 +45,7 @@ As a Computer Science and Technology student, I specialize in building scalable,
 
 <h3>🛠️ Tech Stack</h3>
 
-**Frontend:**
+<p><img src="https://img.shields.io/badge/Frontend-2563EB?style=flat-square&logo=react&logoColor=white" alt="Frontend" /></p>
 <p>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -55,7 +55,7 @@ As a Computer Science and Technology student, I specialize in building scalable,
   <img src="https://img.shields.io/badge/Shadcn_UI-09090B?style=for-the-badge&logo=shadcnui&logoColor=white" alt="Shadcn UI" />
 </p>
 
-**Backend:**
+<p><img src="https://img.shields.io/badge/Backend-1D4ED8?style=flat-square&logo=nodedotjs&logoColor=white" alt="Backend" /></p>
 <p>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
@@ -66,7 +66,7 @@ As a Computer Science and Technology student, I specialize in building scalable,
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
 </p>
 
-**Tools and Technology:**
+<p><img src="https://img.shields.io/badge/Tools_and_Technology-0284C7?style=flat-square&logo=linux&logoColor=white" alt="Tools and Technology" /></p>
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
