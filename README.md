@@ -88,7 +88,7 @@ As a Computer Science and Technology student, I specialize in building scalable,
 
 <h3>🚀 Featured Projects</h3>
 
-<table align="left" width="49%">
+<table>
   <tr>
     <td>
       <h4>🩸 LifeDrop — Blood Donation & Emergency Platform</h4>
@@ -104,9 +104,6 @@ As a Computer Science and Technology student, I specialize in building scalable,
       </p>
     </td>
   </tr>
-</table>
-
-<table align="right" width="49%">
   <tr>
     <td>
       <h4>🏠 RentNest — Rental Property Marketplace</h4>
@@ -122,11 +119,6 @@ As a Computer Science and Technology student, I specialize in building scalable,
       </p>
     </td>
   </tr>
-</table>
-
-<br clear="both"/>
-
-<table align="left" width="49%">
   <tr>
     <td>
       <h4>📦 ParcelPro — Parcel Delivery & Logistics System</h4>
@@ -142,9 +134,6 @@ As a Computer Science and Technology student, I specialize in building scalable,
       </p>
     </td>
   </tr>
-</table>
-
-<table align="right" width="49%">
   <tr>
     <td>
       <h4>🎬 Doomsday Ready — MCU Rewatch & Seat Optimizer</h4>
