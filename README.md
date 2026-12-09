@@ -19,10 +19,10 @@
   <a href="https://rafi-ahmmed.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/PORTFOLIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://docs.google.com/document/d/1Bi1oS-w6ldJ3QUI4bqlQgc8EtZH-QJokheQwviFqozo/edit" target="_blank">
+  <a href="https://drive.google.com/file/d/1_hTe5HIrspqef1KMZ3ftvzzfFuOViLPc/view" target="_blank">
     <img src="https://img.shields.io/badge/RESUME-1D4ED8?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" />
   </a>
-  <a href="YOUR_LINKEDIN_URL" target="_blank">
+  <a href="xhttps://www.linkedin.com/in/rafi-ahmmed1/" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:rafi.ahmmed920@gmail.com">
@@ -92,19 +92,19 @@ As a Computer Science and Technology student, I specialize in building scalable,
   *TypeScript, Express.js, PostgreSQL, Prisma ORM, Redis, bKash*  
   Full-stack emergency blood donation and assistance platform featuring Redis caching, Passport.js authentication, EJS email templates, and bKash payment integration.
   
-  [Live demo](YOUR_LIFEDROP_LIVE_URL) (one-click demo login) · [API code](YOUR_LIFEDROP_API_REPO_URL) · [Client code](YOUR_LIFEDROP_CLIENT_REPO_URL)
+  [Live demo](https://life-drop-two.vercel.app/) (one-click demo login) · [API code](https://github.com/rafi-ahmmed/Life-Drop-Backend) · [Client code](https://github.com/rafi-ahmmed/Life-Drop-Backend)
 
 * **RentNest**  
   *Next.js, TypeScript, Tailwind CSS, Node.js, Express.js, PostgreSQL, Prisma, Stripe*  
   Full-stack rental property marketplace supporting role-based workflows for tenants, landlords, and admins with property filtering, booking management, and Stripe payment webhooks.
 
-  [Live demo](YOUR_RENTNEST_LIVE_URL) (one-click demo login) · [API code](YOUR_RENTNEST_API_REPO_URL) · [Client code](YOUR_RENTNEST_CLIENT_REPO_URL)
+   [Live demo](https://rent-nest-frontend-azure.vercel.app/) · [API code](https://github.com/rafi-ahmmed/RentNest-Server) · [Client code](https://github.com/rafi-ahmmed/RentNest-Frontend)
 
 * **ParcelPro**
   *React.js, TanStack Query, Tailwind CSS, Shadcn UI, Node.js, Express.js, MongoDB, Firebase Auth, Stripe*  
   End-to-end parcel delivery and logistics management platform with automated pricing, role-based dashboards, Firebase Authentication, and Stripe checkout.
  
-  [Live demo](YOUR_PARCELPRO_LIVE_URL) (one-click demo login) · [API code](YOUR_PARCELPRO_API_REPO_URL) · [Client code](YOUR_PARCELPRO_CLIENT_REPO_URL)
+  [Live demo](https://parcel-pro-theta.vercel.app/) · [API code](https://github.com/rafi-ahmmed/ParcelPro-Server) · [Client code](https://github.com/rafi-ahmmed/ParcelPro-Client)
 
 ---
 
