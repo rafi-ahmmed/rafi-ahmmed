@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <b><big>Hi 👋, I'm Rafi Ahmmed</big></b>
+  <b>Hi 👋, I'm Rafi Ahmmed</b>
 </p>
 <p align="center">
   <a href="https://git.io/typing-svg">
