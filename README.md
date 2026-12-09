@@ -119,15 +119,13 @@ As a Computer Science and Technology student, I specialize in building scalable,
 <div align="left">
   <!-- ১. GitHub Streak Counter (বামে) -->
   <a href="https://git.io/streak-stats" target="_blank">
-    <img src="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=rafi-ahmmed&theme=prussian&timezone=%2B06%3A00&background=0D1117&border=1E293B&ring=0066FF&fire=38BDF8&currStreakLabel=0066FF&currStreakNum=FFFFFF&sideLabels=E2E8F0&dates=94A3B8&stroke=1E293B&hide_border=true" alt="GitHub Streak" width="55%" alt="GitHub Streak" align="left" />
+    <img src="https://streak-stats.demolab.com?user=rafi-ahmmed&theme=prussian&timezone=%2B06%3A00&background=0D1117&border=1E293B&ring=0066FF&fire=38BDF8&currStreakLabel=0066FF&currStreakNum=FFFFFF&sideLabels=E2E8F0&dates=94A3B8&stroke=1E293B&hide_border=true" alt="GitHub Streak" width="54%" align="left" />
   </a>
-  
-  <!-- দুই ইমেজের মাঝে গ্যাপ রাখার জন্য অদৃশ্য স্পেস -->
-  <span style="display: inline-block; width: 4%;"></span>
 
-  <!-- ২. Top Languages Card (ডানে) -->
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=rafi-ahmmed&layout=compact&langs_count=5&theme=react&radius=9" width="40%" alt="languages graph" align="left" />
+  <!-- ২. Top Languages Card (ডানে - বর্ডার ছাড়া ও Electric Blue থিমে) -->
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=rafi-ahmmed&layout=compact&langs_count=5&hide_border=true&bg_color=0D1117&title_color=0066FF&text_color=E2E8F0&icon_color=38BDF8&radius=16" width="44%" alt="languages graph" align="right" />
 </div>
+<br clear="both" />
 
 <br /><br style="clear: both;" /><br />
 <br /><br style="clear: both;" /><br />
