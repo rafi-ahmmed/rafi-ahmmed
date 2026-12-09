@@ -5,7 +5,7 @@
     width="100%"
   />
 </p>
-
+<h3 align="center">Hi 👋, I'm Touhidur Zaman</h3>
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img
