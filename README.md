@@ -106,15 +106,9 @@ As a Computer Science and Technology student, I specialize in building scalable,
  
   [Live demo](YOUR_PARCELPRO_LIVE_URL) (one-click demo login) · [API code](YOUR_PARCELPRO_API_REPO_URL) · [Client code](YOUR_PARCELPRO_CLIENT_REPO_URL)
 
-<br clear="both"/>
+---
 
-
-
-
-<!-- শিরোনাম এবং হরিজন্টাল রুলার -->
-<h2 align="left">📊 GitHub Analytics & Statistics</h2>
-
-<br />
+<h3 align="left">📊 GitHub Analytics & Statistics</h3>
 
 <p align="center">
   <a href="https://git.io/streak-stats" target="_blank">
@@ -122,21 +116,12 @@ As a Computer Science and Technology student, I specialize in building scalable,
   </a>
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=rafi-ahmmed&layout=compact&langs_count=5&bg_color=0D1117&border_color=1E293B&title_color=0066FF&text_color=E2E8F0&icon_color=38BDF8&radius=12" alt="Most Used Languages" width="44%" />
 </p>
-<br clear="both" />
-<br clear="both" />
 
-<br /><br style="clear: both;" /><br />
-<br /><br style="clear: both;" /><br />
-<br /><br />
-<br /><br />
-
-
-
+<br />
 
 <!-- GitHub Activity Graph -->
-<!-- সবার নিচে বড় অ্যাক্টিভিটি গ্রাফ চার্টটি -->
 <p align="center">
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rafi-ahmmed&bg_color=0d1117&color=94a3b8&line=0066ff&point=38bdf8&area_color=0066ff&area=true&radius=16)](https://github.com/ashutosh00710/github-readme-activity-graph" />
+  <a href="https://github.com/ashutosh00710/github-readme-activity-graph" target="_blank">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rafi-ahmmed&bg_color=0d1117&color=94a3b8&line=0066ff&point=38bdf8&area_color=0066ff&area=true&radius=16" alt="Rafi Ahmmed's Contribution Graph" width="97%" />
   </a>
 </p>
