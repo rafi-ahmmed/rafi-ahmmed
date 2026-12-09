@@ -119,7 +119,7 @@ As a Computer Science and Technology student, I specialize in building scalable,
 <div align="left">
   <!-- ১. GitHub Streak Counter (বামে - বর্ডারসহ) -->
   <a href="https://git.io/streak-stats" target="_blank">
-    <img src="https://streak-stats.demolab.com?user=rafi-ahmmed&theme=prussian&timezone=%2B06%3A00&background=0D1117&border=1E293B&ring=0066FF&fire=38BDF8&currStreakLabel=0066FF&currStreakNum=FFFFFF&sideLabels=E2E8F0&dates=94A3B8&stroke=1E293B&border_radius=12" alt="GitHub Streak" width="54%" align="left" />
+    <img src="https://streak-stats.demolab.com?user=rafi-ahmmed&theme=prussian&timezone=%2B06%3A00&background=0D1117&border=1E293B&ring=0066FF&fire=38BDF8&currStreakLabel=0066FF&currStreakNum=FFFFFF&sideLabels=E2E8F0&dates=94A3B8&stroke=1E293B&border_radius=4.5" alt="GitHub Streak" width="54%" align="left" />
   </a>
 
   <!-- ২. Top Languages Card (ডানে - বর্ডারসহ) -->
