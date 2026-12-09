@@ -6,9 +6,9 @@
   />
 </p>
 
-<p align="center">
-  <b>Hi 👋, I'm Rafi Ahmmed</b>
-</p>
+
+ # Hi 👋, I'm Rafi Ahmmed
+
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img
