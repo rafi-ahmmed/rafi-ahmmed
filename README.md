@@ -101,7 +101,6 @@ As a Computer Science and Technology student, I specialize in building scalable,
   [Live demo](YOUR_RENTNEST_LIVE_URL) (one-click demo login) · [API code](YOUR_RENTNEST_API_REPO_URL) · [Client code](YOUR_RENTNEST_CLIENT_REPO_URL)
 
 * **ParcelPro**
-* 
   *React.js, TanStack Query, Tailwind CSS, Shadcn UI, Node.js, Express.js, MongoDB, Firebase Auth, Stripe*  
   End-to-end parcel delivery and logistics management platform with automated pricing, role-based dashboards, Firebase Authentication, and Stripe checkout.
  
