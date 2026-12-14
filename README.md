@@ -33,6 +33,8 @@
   <a href="mailto:rafi.ahmmed920@gmail.com">
     <img src="https://img.shields.io/badge/GMAIL-d04a39?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
+
+  ![Profile Views](https://komarev.com/ghpvc/?username=rafi-ahmmed&label=Profile%20Views&color=0066ff&style=for-the-badge)
 </p>
 
 ---
@@ -135,6 +137,3 @@ As a Computer Science and Technology student, I specialize in building scalable,
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rafi-ahmmed/rafi-ahmmed/output/github-contribution-grid-snake.svg" />
   <img alt="github-contribution grid snake" src="https://raw.githubusercontent.com/rafi-ahmmed/rafi-ahmmed/output/github-contribution-grid-snake.svg" />
 </picture>
-
----
-![Profile Views](https://komarev.com/ghpvc/?username=rafi-ahmmed&label=Profile%20Views&color=0066ff&style=for-the-badge)
