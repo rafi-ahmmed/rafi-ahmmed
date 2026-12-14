@@ -137,4 +137,4 @@ As a Computer Science and Technology student, I specialize in building scalable,
 </picture>
 
 ---
-![Profile Views](https://komarev.com/ghpvc/?username=rafi-ahmmed&label=Profile%20Views&color=0e75b6&style=flat)
+![Profile Views](https://komarev.com/ghpvc/?username=rafi-ahmmed&label=Profile%20Views&color=0066ff&style=flat-square))
