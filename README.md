@@ -12,12 +12,11 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0066FF&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Next.js+%7C+TypeScript+%7C+React;Express.js+%7C+PostgreSQL+%7C+Prisma"
-      alt="Typing SVG"
-    />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./header-light.svg" />
+    <img src="./header-dark.svg" width="760" alt="Hi 👋 , I'm Rafi Ahmmed" />
+  </picture>
 </p>
 
 <p align="center">
