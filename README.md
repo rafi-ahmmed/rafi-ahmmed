@@ -6,8 +6,7 @@
   />
 </p>
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./header-light.svg" /><img src="./header-dark.svg" width="600" alt="Hi 👋 , I'm Rafi Ahmmed" /></picture></p>
-
-
+<br />
 <p align="center">
   <a href="https://rafi-ahmmed.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/PORTFOLIO-0000?style=for-the-badge&logo=Similarweb&logoColor=white" alt="Portfolio" />
