@@ -6,11 +6,6 @@
   />
 </p>
 
-
-<p align="center">
-  <img src="./header.svg" width="600" alt="Hi 👋 , I'm Rafi Ahmmed" />
-</p>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg" />
